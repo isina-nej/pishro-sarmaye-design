@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "foundations",
+    "en": "Foundations",
+    "fa": "پایه‌ها، توکن‌ها و کامپوننت‌ها",
+    "num": "01",
+    "size_kb": 825
+  },
+  {
+    "slug": "auth",
+    "en": "Auth",
+    "fa": "احراز هویت و ورود",
+    "num": "03",
+    "size_kb": 916
+  },
+  {
+    "slug": "courses-1",
+    "en": "Courses · Part 1",
+    "fa": "دوره‌ها — بخش ۱",
+    "num": "04",
+    "size_kb": 921
+  },
+  {
+    "slug": "courses-2",
+    "en": "Courses · Part 2",
+    "fa": "دوره‌ها — بخش ۲",
+    "num": "04",
+    "size_kb": 845
+  },
+  {
+    "slug": "courses-3",
+    "en": "Courses · Part 3",
+    "fa": "دوره‌ها — بخش ۳",
+    "num": "04",
+    "size_kb": 887
+  },
+  {
+    "slug": "news",
+    "en": "News",
+    "fa": "اخبار و محتوا",
+    "num": "05",
+    "size_kb": 877
+  },
+  {
+    "slug": "investment-1",
+    "en": "Investment · Part 1",
+    "fa": "سرمایه‌گذاری — بخش ۱",
+    "num": "06",
+    "size_kb": 842
+  },
+  {
+    "slug": "investment-2",
+    "en": "Investment · Part 2",
+    "fa": "سرمایه‌گذاری — بخش ۲",
+    "num": "06",
+    "size_kb": 859
+  },
+  {
+    "slug": "market",
+    "en": "Market",
+    "fa": "بازار و داده‌ها",
+    "num": "07",
+    "size_kb": 892
+  },
+  {
+    "slug": "community",
+    "en": "Community",
+    "fa": "جامعه کاربری",
+    "num": "08",
+    "size_kb": 901
+  },
+  {
+    "slug": "account-1",
+    "en": "Account · Part 1",
+    "fa": "حساب کاربری — بخش ۱",
+    "num": "09",
+    "size_kb": 866
+  },
+  {
+    "slug": "account-2",
+    "en": "Account · Part 2",
+    "fa": "حساب کاربری — بخش ۲",
+    "num": "09",
+    "size_kb": 855
+  },
+  {
+    "slug": "light-mode",
+    "en": "Light Mode Review",
+    "fa": "بررسی تم روشن",
+    "num": "LM",
+    "size_kb": 711
+  }
+]
